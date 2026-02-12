@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Login</h2>
+
+<form>
+    <label>Username</label>
+    <input type="text" placeholder="Enter username">
+
+    <label>Password</label>
+    <input type="password" placeholder="Enter password">
+
+    <input type="submit" value="Login">
+</form>
+<style>
+    /* Import modern font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    height: 100vh;
+    background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Glass card */
+form{
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.1);
+    padding: 40px 35px;
+    width: 350px;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.6);
+    transition: 0.3s ease;
+}
+
+form:hover{
+    box-shadow: 0 0 45px rgba(0,0,0,0.9);
+}
+
+h2{
+    position: absolute;
+    top: 120px;
+    color: #ffffff;
+    letter-spacing: 2px;
+    font-weight: 500;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="password"]{
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    background: #111;
+    color: #fff;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus{
+    border-color: #00ffe1;
+    box-shadow: 0 0 10px #00ffe1;
+}
+
+/* Button */
+input[type="submit"]{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(45deg, #00ffe1, #007cf0);
+    color: #000;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+input[type="submit"]:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 0 15px #00ffe1;
+}
+
+/* Labels */
+form br{
+    display: none;
+}
+
+form{
+    color: #aaa;
+    font-size: 14px;
+}
+
+</style>
+</body>
+</html>

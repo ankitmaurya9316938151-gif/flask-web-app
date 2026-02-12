@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dark Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <form class="register-form">
+        <h2>Create Account</h2>
+
+        <div class="input-group">
+            <input type="text" required>
+            <label>Name</label>
+        </div>
+
+        <div class="input-group">
+            <input type="email" required>
+            <label>Email</label>
+        </div>
+
+        <div class="input-group">
+            <input type="text" required>
+            <label>Username</label>
+        </div>
+
+        <div class="input-group">
+            <input type="password" required>
+            <label>Password</label>
+        </div>
+
+        <button type="submit">Register</button>
+    </form>
+</div>
+<style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+}
+
+.container{
+    width:380px;
+    padding:40px;
+    border-radius:15px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 30px rgba(0,255,255,0.15);
+}
+
+.register-form h2{
+    text-align:center;
+    color:#00ffff;
+    margin-bottom:30px;
+    letter-spacing:1px;
+}
+
+.input-group{
+    position:relative;
+    margin-bottom:30px;
+}
+
+.input-group input{
+    width:100%;
+    padding:12px 10px;
+    background:transparent;
+    border:none;
+    border-bottom:2px solid #555;
+    color:#fff;
+    font-size:16px;
+    outline:none;
+}
+
+.input-group label{
+    position:absolute;
+    left:10px;
+    top:12px;
+    color:#888;
+    transition:0.3s;
+    pointer-events:none;
+}
+
+.input-group input:focus ~ label,
+.input-group input:valid ~ label{
+    top:-10px;
+    font-size:12px;
+    color:#00ffff;
+}
+
+.input-group input:focus{
+    border-bottom:2px solid #00ffff;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:25px;
+    background:#00ffff;
+    color:#000;
+    font-weight:bold;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#00cccc;
+    box-shadow:0 0 15px #00ffff;
+}
+
+</style>
+</body>
+</html>

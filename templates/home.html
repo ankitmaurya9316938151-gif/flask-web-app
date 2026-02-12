@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home - Parul University</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>PARUL UNIVERSITY</h1>
+        <p>Welcome to Student Portal</p>
+    </header>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/contact">Contact</a>
+        <a href="/login">Login</a>
+        <a href="/register">Register</a>
+    </nav>
+
+    <section class="Divit">
+        <h2>Welcome, Student</h2>
+        <p>This is your dashboard home page after login.</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Parul University | All Rights Reserved</p>
+    </footer>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Montserrat', sans-serif;
+}
+
+/* ===== Elegant Dark Teal Background ===== */
+body{
+    min-height:100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color:#eaf6f6;
+    display:flex;
+    flex-direction:column;
+}
+
+/* ===== Header ===== */
+header{
+    text-align:center;
+    padding:35px 20px 25px;
+    border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+header h1{
+    font-size:38px;
+    letter-spacing:4px;
+    font-weight:700;
+    color:#ffffff;
+}
+
+header p{
+    margin-top:6px;
+    font-size:14px;
+    opacity:0.85;
+    color:#b2dfdb;
+}
+
+/* ===== Pill Navbar ===== */
+nav{
+    width:60%;
+    margin:25px auto 50px;
+    display:flex;
+    justify-content:space-around;
+    padding:14px 0;
+    border-radius:50px;
+    background:rgba(255,255,255,0.06);
+    backdrop-filter:blur(10px);
+    box-shadow:0 8px 25px rgba(0,0,0,0.35);
+}
+
+nav a{
+    text-decoration:none;
+    color:#e0f7fa;
+    font-weight:500;
+    padding:8px 18px;
+    border-radius:30px;
+    transition:0.3s ease;
+}
+
+nav a:hover{
+    background:#00acc1;
+    color:#fff;
+    transform:scale(1.08);
+}
+
+/* ===== Dashboard Card ===== */
+section.Divit{
+    width:55%;
+    margin:auto;
+    background:rgba(255,255,255,0.07);
+    padding:55px 40px;
+    border-radius:20px;
+    text-align:center;
+    backdrop-filter:blur(18px);
+    box-shadow:0 10px 40px rgba(0,0,0,0.45);
+    position:relative;
+    overflow:hidden;
+}
+
+/* Soft glow decoration */
+section.Divit::before{
+    content:'';
+    position:absolute;
+    width:300px;
+    height:300px;
+    background:radial-gradient(circle,rgba(0,172,193,0.25),transparent);
+    top:-90px;
+    left:-90px;
+}
+
+section.Divit h2{
+    font-size:28px;
+    margin-bottom:12px;
+    color:#ffffff;
+}
+
+section.Divit p{
+    opacity:0.9;
+    font-size:15px;
+    color:#cfd8dc;
+}
+
+/* ===== Footer ===== */
+footer{
+    margin-top:auto;
+    text-align:center;
+    padding:15px;
+    font-size:13px;
+    color:#b2dfdb;
+    border-top:1px solid rgba(255,255,255,0.1);
+}
+
+</style>
+</body>
+</html>
